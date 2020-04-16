@@ -1,4 +1,3 @@
-# Find your desired community/neighborhood in a city of Germany
 ## Table of contents
 * [Introduction: Business Problem](#introduction)
 * [Data](#data)
