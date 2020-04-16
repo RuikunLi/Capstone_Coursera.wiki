@@ -86,4 +86,4 @@ I lived in Duisburg for a while and a friend of mine would like to move to Duisb
 Purpose of this project is to find the desired community/neighborhood of a city in Germany. By given selected keywords of venues to explore venues from Foursquare API, then cluster them based on their location, draw convex hull and polygon to show the desired community/neighborhood. 
 
 Future version would add a filter of keywords, for example I want to filter the desired community which fulfill my requirements(all keywords contained). 
-Welcome to the Capstone_Coursera wiki!
+
